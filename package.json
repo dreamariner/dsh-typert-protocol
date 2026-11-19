@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-typert-protocol",
   "description": "pinned-source vendor：DSH Typert 协议包（声明源），供 @deepseek-ai/dsh-typert-generator 的 workspace 识别使用（官方形态复刻，见 README）",
-  "version": "0.2.2-rc.2-vendor.0",
+  "version": "0.2.2-rc.5-vendor.0",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -26,7 +26,7 @@
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/dsh-brand": "0.2.2-rc.2",
+    "@deepseek-ai/dsh-brand": "0.2.2-rc.5",
     "@types/node": "^24",
     "typescript": "^5.9",
     "vitest": "^5.0.3",
