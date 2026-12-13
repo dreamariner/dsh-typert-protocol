@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-typert-protocol",
   "description": "pinned-source vendor：DSH Typert 协议包（声明源），供 @deepseek-ai/dsh-typert-generator 的 workspace 识别使用（官方形态复刻，见 README）",
-  "version": "0.2.2-rc.5-vendor.0",
+  "version": "0.3.0-rc.1-vendor.0",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -15,6 +15,10 @@
       "types": "./lib/types/types.d.ts",
       "default": "./lib/types/types.js"
     },
+    "./remote-info": {
+      "types": "./lib/types/remote-info.d.ts",
+      "default": "./lib/types/remote-info.js"
+    },
     "./src/*": "./src/*",
     "./package.json": "./package.json"
   },
@@ -25,8 +29,10 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/dsh-brand": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "4.2.0",
+    "@deepseek-ai/dsh-brand": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-error": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-util-values": "0.3.0-rc.1",
     "@types/node": "^24",
     "typescript": "^5.9",
     "vitest": "^5.0.3",

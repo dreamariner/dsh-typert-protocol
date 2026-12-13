@@ -76,7 +76,9 @@ describe('dsh-typert-protocol 自守护栏', () => {
   it('manifest 是官方形态 exports（生成器按 exports 查子路径反推 src 源码）', () => {
     // 生成器按 manifest 的 exports 查子路径 → 取 target → sourcePathForExport()
     // 反推回 src/ 读源码，缺了整个子路径就报「package reference … is not exported by」。
-    for (const key of ['.', './types', './src/*', './package.json']) {
+    // ./remote-info：官方清单早就有（生成器 emitter 的产物也从它导入），vendor 副本此前
+    // 漏了，0.3.0-rc.1 这次补齐。
+    for (const key of ['.', './types', './remote-info', './src/*', './package.json']) {
       expect(
         Object.keys(manifest.exports ?? {}),
         `manifest.exports 缺少官方形态的 ${key}——生成器 sourcePathForExport 反推会失败`,
