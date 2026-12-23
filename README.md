@@ -8,6 +8,13 @@
 > 所有需要 typert codegen 的外部 DSH 仓库，都以 git submodule 把
 > 本仓挂载到自己的 `packages/protocol`，统一从这里同步上游、维护版本。
 
+## 文档导航
+
+- 当前状态与手册：[docs/wiki/index.md](docs/wiki/index.md)
+- 开发与协作规则：[AGENTS.md](AGENTS.md)
+- 需求与迭代跟踪：[docs/issues/AGENTS.md](docs/issues/AGENTS.md)
+- 版本变更记录：[CHANGELOG.md](CHANGELOG.md)
+
 ## 消费方接入（每个需要 codegen 的外部 DSH 仓库）
 
 ### ① 挂载位置：必须是 `<root>/packages/protocol`（不可软链、不可挪窝）
